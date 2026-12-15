@@ -1,0 +1,37 @@
+[
+  {
+    "year": 2022,
+    "raw_records": 118645,
+    "h1b_records": 115008,
+    "start_date": "2022-07-01",
+    "end_date": "2022-09-30"
+  },
+  {
+    "year": 2023,
+    "raw_records": 127939,
+    "h1b_records": 124376,
+    "start_date": "2023-07-01",
+    "end_date": "2023-09-30"
+  },
+  {
+    "year": 2024,
+    "raw_records": 120897,
+    "h1b_records": 117339,
+    "start_date": "2024-07-01",
+    "end_date": "2024-09-30"
+  },
+  {
+    "year": 2025,
+    "raw_records": 118580,
+    "h1b_records": 114826,
+    "start_date": "2025-07-01",
+    "end_date": "2025-09-30"
+  },
+  {
+    "year": 2026,
+    "raw_records": 119207,
+    "h1b_records": 115452,
+    "start_date": "2026-07-01",
+    "end_date": "2026-09-30"
+  }
+]
